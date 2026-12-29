@@ -1,0 +1,262 @@
+description,category
+Unable to connect to office Wi-Fi,Network
+VPN disconnects every few minutes,Network
+Internet is very slow on the third floor,Network
+Cannot reach the shared drive over LAN,Network
+Ethernet port at my desk shows no link,Network
+Wi-Fi signal drops in meeting room B,Network
+DNS is not resolving internal websites,Network
+VPN client times out while working from home,Network
+Video calls lag because of poor bandwidth,Network
+My laptop gets an invalid IP address,Network
+Guest wireless network is not visible,Network
+Firewall is blocking a vendor website,Network
+Network outage for the entire finance department,Network
+Ping to the gateway shows packet loss,Network
+Need a LAN cable connection at the new desk,Network
+Proxy settings stop web pages from loading,Network
+IP phone shows no network connection,Network
+Router in the lobby keeps restarting,Network
+Cannot connect to the VPN from the hotel,Network
+Wireless keeps asking for the network key,Network
+Remote office link is down,Network
+Downloads are crawling on the company network,Network
+DHCP is not assigning addresses to our team,Network
+Connected to Wi-Fi but no internet access,Network
+Network switch lights are off in the store room,Network
+How do I join the 5 GHz office wireless,Network
+Wi-Fi is not working on my phone,Network
+VPN will not connect this morning,Network
+No internet in the whole wing,Network
+Slow network while uploading files,Network
+Cannot access the intranet over VPN,Network
+Network drive disconnects on Wi-Fi,Network
+LAN connection drops during calls,Network
+Office internet keeps cutting out,Network
+Unable to join the wireless network,Network
+Router firmware may need an update,Network
+IP address conflict warning on my system,Network
+Firewall port needs to be opened,Network
+Weak wireless signal near reception,Network
+DNS error when browsing any site,Network
+Ethernet cable connected but no network,Network
+Bandwidth is poor for video meetings,Network
+Laptop is not turning on,Hardware
+Keyboard keys are stuck,Hardware
+Monitor screen is flickering,Hardware
+Mouse pointer does not move,Hardware
+Printer is jamming paper repeatedly,Hardware
+Laptop battery drains within an hour,Hardware
+Burning smell coming from my desktop,Hardware
+Headset microphone is not working,Hardware
+Docking station does not detect the monitor,Hardware
+Cracked laptop screen needs replacement,Hardware
+Fan is making a loud grinding noise,Hardware
+USB ports stopped working,Hardware
+Webcam shows a black picture,Hardware
+Request a new external monitor,Hardware
+Laptop overheats and shuts down,Hardware
+Charger is damaged and not charging,Hardware
+Hard disk makes clicking sounds,Hardware
+Speakers produce no sound,Hardware
+Projector in the training room will not power on,Hardware
+Touchpad is unresponsive,Hardware
+Desktop beeps three times and shows nothing,Hardware
+Scanner is not feeding documents,Hardware
+Need a replacement keyboard,Hardware
+Power button on my PC is broken,Hardware
+Liquid spilled on my laptop,Hardware
+Printer toner is empty,Hardware
+My laptop will not power on,Hardware
+Laptop screen is black although the power light is on,Hardware
+Keyboard is not typing,Hardware
+Mouse stopped working,Hardware
+Printer is not printing,Hardware
+Monitor shows no signal,Hardware
+Laptop battery is swollen,Hardware
+Charger stopped working,Hardware
+Broken hinge on my laptop,Hardware
+Desktop fan is very noisy,Hardware
+Headset has no sound in one ear,Hardware
+Need a new mouse for my desk,Hardware
+Webcam is not detected,Hardware
+Printer prints blank pages,Hardware
+PC shuts down randomly from heat,Hardware
+Screen has dead pixels,Hardware
+Unable to install Python,Software
+Excel crashes when opening large files,Software
+Outlook keeps freezing while sending mail,Software
+Please install Adobe Reader,Software
+Antivirus update failed,Software
+Teams application will not launch,Software
+Software license has expired,Software
+Windows update is stuck at 40 percent,Software
+Browser shows a certificate warning in the HR app,Software
+PowerPoint closes unexpectedly,Software
+Need a license for Visual Studio,Software
+IDE plugin fails to load,Software
+Zoom app has no option to share screen,Software
+Accounting program shows a runtime error,Software
+Cannot uninstall an old application,Software
+PDF editor will not save changes,Software
+Application is very slow after the latest patch,Software
+Word document recovery panel keeps appearing,Software
+Missing DLL message when starting the design tool,Software
+How do I set my default email client,Software
+Request to upgrade Java version,Software
+Chrome extension stopped working,Software
+Ransomware warning popup from an unknown program,Software
+Spreadsheet macros are disabled,Software
+Payroll app fails to start after update,Software
+Need AutoCAD installed on my computer,Software
+Cannot install the new software,Software
+Application crashes on startup,Software
+Excel formulas stopped calculating,Software
+Outlook will not open,Software
+Please install Slack on my laptop,Software
+Software update failed with an error,Software
+License activation failed for Office,Software
+App keeps freezing after the update,Software
+Need to install Node.js for a project,Software
+Browser crashes whenever I open tabs,Software
+Teams will not load chats,Software
+PDF application is not opening,Software
+Antivirus software keeps showing warnings,Software
+Installer stops halfway through,Software
+Program not responding when I save,Software
+Request a software license for Photoshop,Software
+Forgot my account password,Account
+My account is locked after too many attempts,Account
+Multi factor authentication code is not arriving,Account
+Need access to the HR portal,Account
+Create a login for a new employee,Account
+Password reset link has expired,Account
+Cannot sign in to my email account,Account
+Please disable the account of a departed contractor,Account
+I think my account was hacked,Account
+Authenticator app lost after changing phone,Account
+Request permission for the finance folder,Account
+Username is not recognized at login,Account
+Single sign on fails for the CRM,Account
+My access rights were removed by mistake,Account
+Change my display name after marriage,Account
+Add me to the marketing distribution group,Account
+Security questions are not accepted,Account
+Session expires immediately after I log in,Account
+New joiner has no email account yet,Account
+Password expires today and I cannot change it,Account
+How do I update my recovery phone number,Account
+Unable to log in with correct credentials,Account
+Request admin rights on my profile,Account
+Badge and user ID are not linked,Account
+Someone else is receiving my verification codes,Account
+Locked out of the payroll portal,Account
+I forgot my login password,Account
+Please reset my password,Account
+Account locked and I cannot sign in,Account
+Cannot log in to the email account,Account
+Need a new user account for an intern,Account
+OTP code for login is not received,Account
+Request access to the shared mailbox,Account
+Permission denied when opening the HR folder,Account
+My password is not accepted,Account
+Disable access for an employee who left,Account
+Suspicious login alert on my account,Account
+Unable to sign in with single sign on,Account
+Need my username for the portal,Account
+Two factor authentication is not set up,Account
+Access to the project tool is missing,Account
+Account deactivated by mistake,Account
+PostgreSQL connection refused,Database
+MySQL query is running very slowly,Database
+Database backup job failed last night,Database
+Cannot connect to the Oracle database,Database
+SQL Server transaction log is full,Database
+Records are missing from the customer table,Database
+Deadlock errors in the orders database,Database
+Need read access to the reporting database,Database
+Table appears corrupted after power failure,Database
+MongoDB replica is out of sync,Database
+Restore yesterday's database backup please,Database
+Duplicate key error when inserting rows,Database
+Database connection pool is exhausted,Database
+Stored procedure returns wrong totals,Database
+Production database is down for all users,Database
+Index rebuild is needed on the sales table,Database
+Request a new test schema,Database
+Data migration script failed midway,Database
+SQL login times out on the warehouse,Database
+Redis cache is not persisting data,Database
+Query returns a syntax error on join,Database
+Replication lag between primary and standby,Database
+Database disk space is almost exhausted,Database
+Accidental delete caused data loss in a table,Database
+How do I export a table to CSV from pgAdmin,Database
+Foreign key constraint violation during import,Database
+Database connection timed out,Database
+SQL query takes too long to run,Database
+Cannot connect to the PostgreSQL database,Database
+MySQL service rejects the connection,Database
+Database backup restore is needed,Database
+Data is missing from a database table,Database
+Table lock is blocking other queries,Database
+Need permission to query the sales database,Database
+Database is corrupted and will not open,Database
+Oracle tablespace is full,Database
+Slow queries on the reporting database,Database
+Schema change needed for the orders table,Database
+Duplicate records inserted in the database,Database
+SQL Server service stopped responding to queries,Database
+Database replication has stopped,Database
+Export of database data failed,Database
+Website returns a 502 error,Server
+Application server is not responding,Server
+Server CPU usage is at 100 percent,Server
+Web server shows 503 service unavailable,Server
+Disk on the file server is full,Server
+SSL certificate on the web server expired,Server
+Virtual machine will not boot,Server
+Nginx failed to restart after config change,Server
+Production server outage affecting everyone,Server
+Cannot SSH into the Linux host,Server
+Scheduled cron job did not run on the server,Server
+Memory leak on the API host,Server
+Deployment to the staging server failed,Server
+Docker containers keep restarting,Server
+Request a new virtual machine for testing,Server
+Load balancer marks a node unhealthy,Server
+Internal portal gives 500 internal error,Server
+Email server queue is not delivering,Server
+Server room temperature alert triggered,Server
+Apache logs show repeated crashes,Server
+Remote desktop to the Windows server fails,Server
+Backup server is offline,Server
+Kubernetes pod stuck in pending state,Server
+FTP service stopped on the host,Server
+Gateway timeout when calling the API endpoint,Server
+Need more storage on the build server,Server
+Website is down,Server
+Web page shows a 500 error,Server
+Server is not reachable,Server
+High memory usage on the server,Server
+Server disk space is full,Server
+Web server keeps crashing,Server
+API returns 503 errors,Server
+Restart needed for the application server,Server
+Hosted site is loading with a gateway error,Server
+Virtual machine is frozen,Server
+Deployment on the server is stuck,Server
+Linux server rejects SSH logins,Server
+SSL certificate expired on the website,Server
+Backup server job cannot run,Server
+Docker host stopped responding,Server
+Request more CPU for the VM,Server
+Unable to connect to office Wi-Fi,Network
+Cannot access the intranet over VPN,Network
+Projector in the training room will not power on,Hardware
+Software license has expired,Software
+Teams will not load chats,Software
+Someone else is receiving my verification codes,Account
+Database connection pool is exhausted,Database
+Website returns a 502 error,Server
+Server disk space is full,Server
